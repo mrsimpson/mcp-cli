@@ -281,7 +281,6 @@ export async function waitForFile(
   const { timeoutMs = 10000, interval = 100 } = options;
   const startTime = Date.now();
 
-  // eslint-disable-next-line no-constant-condition
   while (true) {
     if (await fileExists(filepath)) {
       return;

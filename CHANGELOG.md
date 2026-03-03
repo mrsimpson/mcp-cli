@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Migrated ESLint from v8 (deprecated) to v9 with flat config (`eslint.config.js`)
+- Removed deprecated `@types/uuid` stub package (uuid provides its own types)
+- Moved `isolatedModules` option from jest config to `tsconfig.test.json` (ts-jest v30 requirement)
+- Updated `@types/node` to latest
+
 ## [0.1.10] - 2026-03-01
 
 ### Added
